@@ -1,0 +1,35 @@
+{:source "package:analyzer 14.4.0 lib/src/dart/ast/ast.dart",
+ :package "analyzer 14.4.0",
+ :classes 350,
+ :unit-members
+ #{"ClassDeclaration"
+   "ClassTypeAlias"
+   "EnumDeclaration"
+   "ExtensionDeclaration"
+   "ExtensionTypeDeclaration"
+   "FunctionDeclaration"
+   "FunctionTypeAlias"
+   "GenericTypeAlias"
+   "MixinDeclaration"
+   "TopLevelVariableDeclaration"
+   "TypeAlias"},
+ :class-members
+ #{"ConstructorDeclaration"
+   "FieldDeclaration"
+   "MethodDeclaration"
+   "PrimaryConstructorBody"},
+ :leaf-tags
+ #{"ClassDeclaration"
+   "ClassTypeAlias"
+   "ConstructorDeclaration"
+   "EnumDeclaration"
+   "ExtensionDeclaration"
+   "ExtensionTypeDeclaration"
+   "FieldDeclaration"
+   "FunctionDeclaration"
+   "FunctionTypeAlias"
+   "GenericTypeAlias"
+   "MethodDeclaration"
+   "MixinDeclaration"
+   "PrimaryConstructorBody"
+   "TopLevelVariableDeclaration"}}

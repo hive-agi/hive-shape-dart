@@ -1,0 +1,9 @@
+name: hive_shape_dartast
+description: Dart source -> the package:analyzer syntax tree as JSON, for hive-shape-dart.
+publish_to: none
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  analyzer: 14.4.0

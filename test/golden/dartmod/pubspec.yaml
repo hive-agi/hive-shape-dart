@@ -1,0 +1,6 @@
+name: dartmod
+description: The golden package hive-shape-dart's module laws run against.
+publish_to: none
+
+environment:
+  sdk: ^3.0.0

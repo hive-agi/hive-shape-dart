@@ -1,0 +1,12 @@
+{:addon/id           "hive.shape.dart"
+ :addon/kind         :addon
+ :addon/type         :native
+ :addon/init-ns      "hive-shape-dart.dart-init"
+ :addon/init-fn      "addon-ctor"
+ :addon/dependencies #{"hive.shape"}
+ :addon/requires-capabilities #{:shape/lang-tiers}
+ :addon/capabilities #{:shape/lang-tier :health-reporting}
+ :addon/description  "The Dart language tier: package:analyzer's syntax tree, a declaration vocabulary derived from the analyzer's own AST interfaces, malli value objects and dart-format-verified edits, registered into hive-shape's tier registry, sourced from hive-shape-dart"
+ ;; The manifest enum is :beta | :dormant | :experimental | :stable.
+ :addon/maturity :experimental
+ :addon/trust-class :foss}

@@ -1,0 +1,6 @@
+{:project-id  "hive-shape-dart"
+ :parent      "hive"
+ :description "The Dart LangTier for hive-shape: package:analyzer AST, dart format as oracle"
+ :license     "LicenseRef-MITNC-1.1"
+ :language    :clojure
+ :carto {:source-roots ["dev" "resources" "src" "test"]}}

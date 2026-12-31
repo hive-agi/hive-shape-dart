@@ -1,0 +1,15 @@
+/local.deps.edn
+/.cpcache/
+/target/
+/.clj-kondo/
+/.lsp/
+/.claude/
+
+# Dart build state. The helper is compiled on first use into
+# ~/.cache/hive-shape-dart, never into the tree.
+.dart_tool/
+/resources/dartast/dartast
+/test/golden/dartmod/pubspec.lock
+
+# nREPL writes this when a session is spawned in the project.
+.nrepl-port
