@@ -1,5 +1,14 @@
 # hive-shape-dart
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-shape-dart.svg)](https://clojars.org/io.github.hive-agi/hive-shape-dart)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-shape-dart)](https://cljdoc.org/d/io.github.hive-agi/hive-shape-dart/CURRENT)
+[![CI](https://github.com/hive-agi/hive-shape-dart/actions/workflows/staging-gate.yml/badge.svg)](https://github.com/hive-agi/hive-shape-dart/actions/workflows/staging-gate.yml)
+[![License: MIT + No Capture License 1.1](https://img.shields.io/badge/License-MITNC--1.1-blue.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+<!-- /hive-badges -->
+
 The Dart half of the shape substrate. A declaration vocabulary taken from
 `package:analyzer`, malli value objects, AST-exact extents, and edits whose
 oracle is `dart format`.
